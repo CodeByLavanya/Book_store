@@ -1,0 +1,48 @@
+.item-detail-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.item-detail-container {
+  display: flex;
+  border: 1px solid #ccc;
+  padding: 20px;
+  max-width: 800px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.item-image img {
+  width: 100%;
+  height: auto;
+}
+
+.item-details {
+  margin-left: 20px;
+}
+
+.item-details h2 {
+  margin-bottom: 10px;
+}
+
+.item-details p {
+  margin: 5px 0;
+}
+
+.item-buttons {
+  margin-top: 20px;
+}
+
+.item-buttons button {
+  padding: 10px 15px;
+  margin-right: 10px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.item-buttons button:hover {
+  background-color: #0056b3;
+}

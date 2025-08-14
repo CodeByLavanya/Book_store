@@ -1,0 +1,279 @@
+{
+  "user": [
+    {
+      "id": "71fe",
+      "name": "Lavanya",
+      "password": "123456",
+      "email": "lava@gmail.com"
+    }
+  ],
+  "Book": [
+    {
+      "id": "1",
+      "title": "The Name of the Wind",
+      "author": "Patrick Rothfuss",
+      "rating": 4.5,
+      "price": "160.00",
+      "category": "Fantasy",
+      "Summary": "This epic fantasy novel follows the story of Kvothe, a gifted young man who grows up to become a legend. It explores his life from his childhood in a traveling troupe to his years at a prestigious university, where he learns about magic and uncovers the truth behind his parents' murder.",
+      "picture": "https://m.media-amazon.com/images/I/611iKJa7a-L._AC_UF1000,1000_QL80_.jpg",
+      "quantity": 13
+    },
+    {
+      "id": "2",
+      "title": " A Song of Ice and Fire: A Game of Thrones",
+      "author": "George R.R. Martin",
+      "rating": 4.5,
+      "price": "170.00",
+      "category": "Fantasy",
+      "Summary": " In a world where summer and winter can last years, noble families vie for control of the Iron Throne. The story interweaves political intrigue, complex characters, and epic battles in a richly detailed fantasy world.",
+      "picture": "https://m.media-amazon.com/images/I/718QVhNdUrL._AC_UF1000,1000_QL80_.jpg",
+      "quantity": 18
+    },
+    {
+      "id": "3",
+      "title": "The Hobbit",
+      "author": " J.R.R. Tolkien",
+      "rating": 4.5,
+      "price": "115.00",
+      "category": "Fantasy",
+      "Summary": "This classic fantasy novel follows Bilbo Baggins, a hobbit who is thrust into an epic quest with a group of dwarves to reclaim their homeland from the dragon Smaug. It’s a tale of adventure, bravery, and personal growth.",
+      "picture": "https://m.media-amazon.com/images/M/MV5BMzU0NDY0NDEzNV5BMl5BanBnXkFtZTgwOTIxNDU1MDE@._V1_.jpg",
+      "quantity": 93
+    },
+    {
+      "id": "4",
+      "title": "Sapiens: A Brief History of Humankind",
+      "author": "Yuval Noah Harari",
+      "rating": 4.5,
+      "price": "130.00",
+      "category": "Non-fiction",
+      "Summary": "This book explores the history of the human species, from the emergence of Homo sapiens to the present day. It discusses the development of cultures, societies, and the impact of technology and ideology.",
+      "picture": "https://rukminim2.flixcart.com/image/850/1000/xif0q/regionalbooks/b/e/o/sapience-a-brief-history-of-humankind-original-imagzbc62hfpfhx7.jpeg?q=90&crop=false",
+      "quantity": 2
+    },
+    {
+      "id": "5",
+      "title": "Educated",
+      "author": "Tara Westover",
+      "rating": 4.5,
+      "price": "11.00",
+      "category": "Non-fiction",
+      "Summary": "A memoir by Tara Westover detailing her journey from growing up in a strict and abusive household in rural Idaho with no formal education to earning a PhD from Cambridge University.",
+      "picture": "https://m.media-amazon.com/images/I/71QIkI8YetL._AC_UF1000,1000_QL80_.jpg",
+      "quantity": 2
+    },
+    {
+      "id": "6",
+      "title": "The Immortal Life of Henrietta Lacks",
+      "author": "Rebecca Skloot",
+      "rating": 4.5,
+      "price": "240.00",
+      "category": "Non-fiction",
+      "Summary": "This book tells the story of Henrietta Lacks, whose cells were taken without her knowledge and used for scientific research, leading to numerous medical breakthroughs. It explores issues of ethics, racism, and medical history.",
+      "picture": "https://m.media-amazon.com/images/I/81coyP8S-ZL._AC_UF1000,1000_QL80_.jpg",
+      "quantity": 71
+    },
+    {
+      "id": "7",
+      "title": "The Haunting of Hill House",
+      "author": " Shirley Jackson",
+      "rating": 4.5,
+      "price": "670.00",
+      "category": "Horror",
+      "Summary": " This psychological horror novel explores the experiences of four people who spend time in a supposedly haunted house. It delves into themes of fear, madness, and the unknown.",
+      "picture": "https://m.media-amazon.com/images/M/MV5BMTU4NzA4MDEwNF5BMl5BanBnXkFtZTgwMTQxODYzNjM@._V1_.jpg",
+      "quantity": 59
+    },
+    {
+      "id": "8",
+      "title": "The Shining",
+      "author": "Stephen King",
+      "rating": 4.5,
+      "price": "155.00",
+      "category": "Horror",
+      "Summary": " This classic horror novel follows Jack Torrance, his wife Wendy, and their son Danny as they move into an isolated hotel for the winter. The hotel's dark and supernatural influence begins to unravel Jack's sanity.",
+      "picture": "https://m.media-amazon.com/images/I/81CuEX3W9UL._AC_UF1000,1000_QL80_.jpg",
+      "quantity": 3
+    },
+    {
+      "id": "9",
+      "title": "Dracula",
+      "author": " Bram Stoker",
+      "rating": 4.5,
+      "price": "240.00",
+      "category": "Horror",
+      "Summary": "This iconic Gothic horror novel introduces Count Dracula and his quest to move from Transylvania to England in order to spread the undead curse. It’s a tale of horror, romance, and the battle between good and evil.",
+      "picture": "https://m.media-amazon.com/images/I/41YnrvVY7IL.jpg",
+      "quantity": 75
+    },
+    {
+      "id": "10",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "rating": 4.5,
+      "price": "210.00",
+      "category": "Science Fiction",
+      "Summary": " Set in a distant future amidst a huge interstellar empire, Dune tells the story of Paul Atreides and his family as they become embroiled in a conflict over the desert planet Arrakis, the only source of a valuable substance known as spice.",
+      "picture": "https://5.imimg.com/data5/SELLER/Default/2022/3/TX/KN/VL/148839554/dune-book.jpg",
+      "quantity": 84
+    },
+    {
+      "id": "11",
+      "title": "Neuromancer",
+      "author": "William Gibson",
+      "rating": 4.5,
+      "price": "190.00",
+      "category": "Science Fiction",
+      "Summary": " A cornerstone of the cyberpunk genre, this novel follows Case, a washed-up computer hacker hired for a final job that involves a complex and dangerous virtual heist.",
+      "picture": "https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fac587963-50e0-4fc5-a74b-57a49ff03167_522x744.jpeg",
+      "quantity": 93
+    },
+    {
+      "id": "12",
+      "title": "The Left Hand of Darkness",
+      "author": "Ursula K. Le Guin",
+      "rating": 4.5,
+      "price": "320.00",
+      "category": "Science Fiction",
+      "Summary": " Set on a planet where inhabitants can change gender, this novel explores themes of gender, politics, and human nature through the eyes of an envoy from Earth.",
+      "picture": "https://m.media-amazon.com/images/I/71WMmOuMOoL._AC_UF1000,1000_QL80_.jpg",
+      "quantity": 33
+    },
+    {
+      "id": "13",
+      "title": "All the Light We Cannot See",
+      "author": "Anthony Doerr",
+      "rating": 4.5,
+      "price": "369.00",
+      "category": "Historical Fiction",
+      "Summary": " This Pulitzer Prize-winning novel follows a blind French girl and a German soldier during World War II. Their stories intersect as they navigate the devastation of war.",
+      "picture": "https://www.crossword.in/cdn/shop/files/81ZlVO5TyJL._SL1500.jpg?v=1697020806",
+      "quantity": 51
+    },
+    {
+      "id": "14",
+      "title": "The Book Thief",
+      "author": "Markus Zusak",
+      "rating": 4.5,
+      "price": "170.00",
+      "category": "Historical Fiction",
+      "Summary": "Narrated by Death, this novel tells the story of Liesel Meminger, a young girl in Nazi Germany who finds solace in stealing books and sharing them with others.",
+      "picture": "https://m.media-amazon.com/images/I/91JGwQlnu7L._AC_UF1000,1000_QL80_.jpg",
+      "quantity": 91
+    },
+    {
+      "id": "15",
+      "title": "The Nightingale",
+      "author": "Kristin Hannah",
+      "rating": 4.5,
+      "price": "110.00",
+      "category": "Historical Fiction",
+      "Summary": "This novel follows the lives of two French sisters during World War II, exploring their experiences with love, resistance, and survival in occupied France.",
+      "picture": "https://ik.imagekit.io/panmac/tr:di-placeholder_portrait_aMjPtD9YZ.jpg,tr:w-350,f-jpg,pr-true/edition/9781509898411.jpg",
+      "quantity": 35
+    },
+    {
+      "id": "16",
+      "title": "Gone Girl",
+      "author": "Gillian Flynn",
+      "rating": 4.5,
+      "price": "110.00",
+      "category": "Crime Fiction",
+      "Summary": "This psychological thriller revolves around the disappearance of Amy Dunne and the ensuing media frenzy and police investigation. The novel delves into the complexities of marriage and deceit.",
+      "picture": "https://m.media-amazon.com/images/I/71+khXHbe5L._AC_UF1000,1000_QL80_.jpg",
+      "quantity": 2
+    },
+    {
+      "id": "17",
+      "title": "The Girl with the Dragon Tattoo",
+      "author": "Stieg Larsson",
+      "rating": 4.5,
+      "price": "160.00",
+      "category": "Crime Fiction",
+      "Summary": " A journalist and a hacker team up to investigate a decades-old disappearance in Sweden, uncovering dark secrets along the way. It’s a gripping mix of mystery and social commentary.",
+      "picture": "https://rukminim2.flixcart.com/image/850/1000/kklhbbk0/book/w/w/p/the-girl-with-the-dragon-tattoo-original-imafzwrpg6snapkx.jpeg?q=90&crop=false",
+      "quantity": 56
+    },
+    {
+      "id": "18",
+      "title": "In the Woods",
+      "author": "Tana French",
+      "rating": 4.5,
+      "price": "140.00",
+      "category": "Crime Fiction",
+      "Summary": "This psychological crime novel follows detective Rob Ryan as he investigates a young girl's murder in a small Irish town, which is linked to a traumatic event from his own past.",
+      "picture": "https://m.media-amazon.com/images/I/81zEgigOT9L._AC_UF1000,1000_QL80_.jpg",
+      "quantity": 19
+    },
+    {
+      "id": "19",
+      "title": "Thinking, Fast and Slow",
+      "author": " Daniel Kahneman",
+      "rating": 4.5,
+      "price": "153.00",
+      "category": "Psychology",
+      "Summary": "Nobel laureate Daniel Kahneman explores the two systems of thought that drive our decisions: the fast, intuitive, and emotional system, and the slow, deliberate, and logical system.",
+      "picture": "https://m.media-amazon.com/images/I/71f6DceqZAL._AC_UF350,350_QL50_.jpg",
+      "quantity": 19
+    },
+    {
+      "id": "20",
+      "title": "Man's Search for Meaning",
+      "author": "Viktor E. Frankl",
+      "rating": 4.5,
+      "price": "240.00",
+      "category": "Psychology",
+      "Summary": "This memoir by Holocaust survivor Viktor Frankl explores his experiences in concentration camps and his psychotherapeutic method of finding meaning in all forms of existence.",
+      "picture": "https://m.media-amazon.com/images/I/61157LApbuL._AC_UF1000,1000_QL80_.jpg",
+      "quantity": 2
+    },
+    {
+      "id": "21",
+      "title": "Grit: The Power of Passion and Perseverance",
+      "author": "Angela Duckworth",
+      "rating": 4.5,
+      "price": "100.00",
+      "category": "Psychology",
+      "Summary": "Angela Duckworth examines the role of grit—passion and perseverance—in achieving success and explores how this quality can be developed and nurtured.",
+      "picture": "https://m.media-amazon.com/images/I/71gPBwjsEfL._AC_UF1000,1000_QL80_.jpg",
+      "quantity": 40
+    }
+  ],
+  "cartItems": [
+    {
+      "id": "1",
+      "title": "The Name of the Wind",
+      "author": "Patrick Rothfuss",
+      "rating": 4.5,
+      "price": "160.00",
+      "category": "Fantasy",
+      "Summary": "This epic fantasy novel follows the story of Kvothe, a gifted young man who grows up to become a legend. It explores his life from his childhood in a traveling troupe to his years at a prestigious university, where he learns about magic and uncovers the truth behind his parents' murder.",
+      "picture": "https://m.media-amazon.com/images/I/611iKJa7a-L._AC_UF1000,1000_QL80_.jpg",
+      "quantity": 3
+    }
+  ],
+  "Favorites": [
+    {
+      "id": "1",
+      "title": "The Name of the Wind",
+      "author": "Patrick Rothfuss",
+      "rating": 4.5,
+      "price": "160.00",
+      "category": "Fantasy",
+      "Summary": "This epic fantasy novel follows the story of Kvothe, a gifted young man who grows up to become a legend. It explores his life from his childhood in a traveling troupe to his years at a prestigious university, where he learns about magic and uncovers the truth behind his parents' murder.",
+      "picture": "https://m.media-amazon.com/images/I/611iKJa7a-L._AC_UF1000,1000_QL80_.jpg",
+      "quantity": 16
+    }
+  ],
+  "Account": [
+    {
+      "id": "71fe",
+      "name": "Lavanya",
+      "password": "123456",
+      "email": "lava@gmail.com",
+      "phone": "5353535353",
+      "address": "no.34,sriv"
+    }
+  ]
+}

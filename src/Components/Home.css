@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    font-family: "Poppins", sans-serif;
+}
+.cus_borderbottom{
+    border-bottom: 1px solid #eeeeeea4 ;
+}
+.Product_template{
+    display: flex;
+    width: 100%;
+}
+.Facet{
+    width: 30%;
+    padding: 15px;
+    border-right: 1px solid #eeeeeea4;
+}
+.Product_container{
+    width: 70%;
+    padding: 15px;
+}
+.Categories_header{
+    font-weight: 500;
+    font-size: 24px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eeeeeea4;
+    margin-bottom: 5px;
+}
+.category_name:hover{
+    color: rgb(180, 29, 130);
+}
+.test2{
+    padding: 2px;
+}
+.category_name{
+    display: flex;
+    padding: 15px;
+}
+.category_body{
+      width: 65%;
+}
+.category{
+    width: 100px;
+}

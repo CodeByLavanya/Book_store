@@ -1,0 +1,40 @@
+.Dash_board {
+    padding: 20px;
+  }
+  
+  .book_list {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  .book_item {
+    display: flex;
+    flex-direction: row;
+    margin: 10px;
+    border: 1px solid #ddd;
+    padding: 10px;
+  }
+  
+  .book_img img {
+    width: 180px;
+    height: 250px;
+  }
+  
+  .book_details {
+    margin-left: 20px;
+  }
+  
+  .btn_actions button {
+    margin-right: 10px;
+    padding: 5px 10px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .btn_actions button:hover {
+    background-color: #0056b3;
+  }
+
+  

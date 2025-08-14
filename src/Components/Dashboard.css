@@ -1,0 +1,30 @@
+.book_list{
+  display: grid;
+  grid-template-columns: auto auto auto ;
+  gap: 80px;
+}
+.book_item{
+  border: 1px solid #4e3d3dcb;
+}
+.book_img{
+  display: flex;
+  justify-content: center;
+  padding:15px 0px;
+  border-bottom: 1px solid #b67575;
+}
+.book_details{
+  padding: 10px;
+
+}
+.cart_btn{
+ background-color: #b67575;
+}
+.quantity{
+  width: 50px;
+}
+.Button_Dash{
+  background-color: #040c0ccb;
+  border-radius: 5px;
+  color: #fff;
+  padding: 8px;
+}

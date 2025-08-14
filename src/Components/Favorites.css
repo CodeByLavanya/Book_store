@@ -1,0 +1,66 @@
+.favorites-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    color: #333;
+  }
+  
+  .favorite-item {
+    display: flex;
+    align-items: center;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    padding: 15px;
+  }
+  
+  .favorite-item img {
+    width: 150px;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-right: 20px;
+  }
+  
+  .favorite-item h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .favorite-item p {
+    margin: 5px 0;
+    font-size: 1.2em;
+    color: #666;
+  }
+  
+  .favorite-item button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    font-size: 1.2em;
+    color: #fff;
+    background-color: #e74c3c;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .favorite-item button:hover {
+    background-color: #c0392b;
+  }
+  
+  p {
+    font-size: 1.2em;
+    text-align: left;
+    color: #666;
+
+  }
+  
